@@ -1,0 +1,111 @@
+{
+    "balance": 8651,
+    "xp": 35,
+    "level": 2,
+    "coins": 150,
+    "wins": 5,
+    "losses": 7,
+    "draws": 0,
+    "total_bet": 5423,
+    "total_win": 312,
+    "biggest_win": 100,
+    "biggest_bet": 1000,
+    "win_streak": 2,
+    "best_streak": 2,
+    "games_played": 12,
+    "jackpot": 10273,
+    "daily_last": "2026-08-22",
+    "achievements": [
+        "🎮 Перша гра"
+    ],
+    "history": [
+        {
+            "game": "Карти",
+            "result": "win",
+            "amount": 100
+        },
+        {
+            "game": "Кістки",
+            "result": "win",
+            "amount": 100
+        },
+        {
+            "game": "Кістки",
+            "result": "loss",
+            "amount": -100
+        },
+        {
+            "game": "Кістки",
+            "result": "win",
+            "amount": 100
+        },
+        {
+            "game": "Кістки",
+            "result": "loss",
+            "amount": -1000
+        },
+        {
+            "game": "Кістки",
+            "result": "loss",
+            "amount": -1000
+        },
+        {
+            "game": "Слоти",
+            "result": "loss",
+            "amount": -1000
+        },
+        {
+            "game": "Слоти",
+            "result": "loss",
+            "amount": -1000
+        },
+        {
+            "game": "Карти",
+            "result": "loss",
+            "amount": -1000
+        },
+        {
+            "game": "Карти",
+            "result": "win",
+            "amount": 11
+        },
+        {
+            "game": "Карти",
+            "result": "loss",
+            "amount": -11
+        },
+        {
+            "game": "Кістки",
+            "result": "win",
+            "amount": 1
+        }
+    ],
+    "quests": {
+        "games": 0,
+        "wins": 0,
+        "target": 3
+    },
+    "shop": {
+        "theme_gold": false,
+        "theme_red": false,
+        "effect_luck": false,
+        "double_xp": false,
+        "theme_neon": false,
+        "theme_purple": false,
+        "luck_effect": false
+    },
+    "free_bets": 0,
+    "free_spins": 0,
+    "daily_streak": 0,
+    "quest": {
+        "games": 3,
+        "wins": 2,
+        "bet": 300,
+        "target_games": 6,
+        "target_wins": 4,
+        "target_bet": 10000
+    },
+    "battle_pass": {
+        "claimed": []
+    }
+}
